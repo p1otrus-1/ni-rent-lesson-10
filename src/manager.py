@@ -79,7 +79,16 @@ class Manager:
         return True
 
     def get_apartment(self, apartment_key: str) -> Apartment | None:
-        """Get an apartment by its key."""
+        """
+        Get an apartment by its key.
+        Example:
+        ----
+            >>> manager = Manager(Parameters())
+            >>> manager.get_apartment("apart-polanka")
+        
+        
+        Returns: Apartment object, or None if key is invalid.
+        """
         return self.apartments.get(apartment_key, None)
 
     def get_apartment_costs(
