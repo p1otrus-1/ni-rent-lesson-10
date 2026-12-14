@@ -26,13 +26,19 @@ class Manager:
 
     def __init__(self, parameters: Parameters):
         self.parameters = parameters
-
+        """Configuration parameters for the apartment management system."""
         self.apartments = {}
+        """List of apartments managed by this object"""
         self.tenants = {}
+        """List of tenants that live in apartments managed by this object"""
         self.transfers = []
+        """List of transfers from tenants"""
         self.bills = []
+        """List of bills paid from each apartmnet"""
         self.tenants_blacklist = []
+        """Blacklist of tenants that should not be in list of tenants"""
         self.apartment_events = []
+        """List of apartment events like fixes or changes."""
 
         self.load_data()
 
